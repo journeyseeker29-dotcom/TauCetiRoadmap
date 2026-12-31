@@ -441,10 +441,13 @@ is weak: equality is allowed.
   [GVL, Theorem 5.2.2, p. 230; B, (1.2.9), p. 10]. Route: one step from
   `IsReducedQR.gram_and_range` and the uniqueness of the Cholesky factor in Tau Ceti.
 
-*In Tau Ceti:* all of this section, in `TauCeti/Analysis/Matrix/QR.lean`: `Matrix.IsReducedQR`,
-`Matrix.exists_unitary_mul_upperTrapezoidal`, `Matrix.exists_isReducedQR`,
-`Matrix.existsUnique_isReducedQR`, `Matrix.IsReducedQR.gram_and_range` and, for the real case,
-`Matrix.IsReducedQR.transpose_eq_cholesky`.
+*In Tau Ceti:* the statements of this section except the Householder route for full QR and the three
+groups of checks, in `TauCeti/Analysis/Matrix/QR.lean` (Tau Ceti `main` commit
+`38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99`): The definition is `Matrix.IsReducedQR`
+(`Matrix.isReducedQR_iff`); full and reduced existence are
+`Matrix.exists_unitary_mul_upperTrapezoidal` and `Matrix.exists_isReducedQR`; uniqueness with
+positive real diagonal is `Matrix.existsUnique_isReducedQR`; the Gram matrix and range are
+`Matrix.IsReducedQR.gram_and_range`; the real case is `Matrix.IsReducedQR.transpose_eq_cholesky`.
 
 **Checks.**
 - `[[3], [4]] = [[3/5], [4/5]] · [[5]]`.

@@ -112,18 +112,18 @@ Define `IsLeastSquares X y b`: for every `b' : E`, `‖y − X b‖ ≤ ‖y −
 The proof is the characterization of the nearest point of a subspace by orthogonality of the
 residual, with `⟪X b', y − X b⟫ = ⟪b', X†(y − X b)⟫`.
 
-*In Tau Ceti:* all of this section, in
-`TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean`: the predicate
-`LinearMap.IsLeastSquares`; the normal equations
-`LinearMap.isLeastSquares_iff_adjoint_apply`; the projection
-`LinearMap.isLeastSquares_iff_apply_eq_starProjection`; existence
-`LinearMap.exists_isLeastSquares`; the solution set
-`LinearMap.IsLeastSquares.isLeastSquares_iff_sub_mem_ker`; uniqueness
-`LinearMap.existsUnique_isLeastSquares_iff_injective`; the common fitted value
-`LinearMap.IsLeastSquares.apply_eq`; and the solution of least norm
-`LinearMap.existsUnique_isLeastSquares_mem_orthogonal_ker`,
+*In Tau Ceti:* the statements of this section except the three numerical checks, in
+`TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean` (Tau Ceti `main` commit
+`38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99`): The definition is `LinearMap.IsLeastSquares`
+(`LinearMap.isLeastSquares_def`); normal equations are `LinearMap.isLeastSquares_iff_adjoint_apply`;
+the projection is `LinearMap.isLeastSquares_iff_apply_eq_starProjection`; existence, the solution
+set, uniqueness and the common fitted value are `LinearMap.exists_isLeastSquares`,
+`LinearMap.IsLeastSquares.isLeastSquares_iff_sub_mem_ker`,
+`LinearMap.existsUnique_isLeastSquares_iff_injective` and `LinearMap.IsLeastSquares.apply_eq`; the
+solution of least norm is `LinearMap.existsUnique_isLeastSquares_mem_orthogonal_ker`,
 `LinearMap.IsLeastSquares.norm_le_of_mem_orthogonal_ker` and
-`LinearMap.IsLeastSquares.eq_of_norm_le`.
+`LinearMap.IsLeastSquares.eq_of_norm_le`. The orthogonality characterization is
+`LinearMap.isLeastSquares_iff_sub_mem_orthogonal_range`.
 
 *Needs:* Mathlib `Submodule.starProjection`, `Submodule.starProjection_minimal`,
 `Submodule.norm_eq_iInf_iff_real_inner_eq_zero`, `LinearMap.adjoint`,

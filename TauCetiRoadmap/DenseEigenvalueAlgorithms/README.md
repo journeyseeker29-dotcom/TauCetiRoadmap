@@ -239,14 +239,19 @@ discriminant; the conventions of MatrixFactorizationsAndSparseElimination §1.2.
 - `A = [[1, 0, 1]]` (`1 × 3`): `σ₀ = √2`; `Aᴴ A` has eigenvalues `2, 0, 0`, padded past
   `min m n = 1`, and `A Aᴴ = [2]`; `‖A‖_F² = 2`.
 
-*In Tau Ceti:* all of this section. In `TauCeti/Analysis/Matrix/SingularValues/Decomposition.lean`:
-`Matrix.rectDiagonal`, `Matrix.singularValueDiagonal`, `Matrix.singularValues_rectDiagonal`,
+*In Tau Ceti:* the statements of this section except the four groups of numerical checks and the
+alternate proof routes, in `TauCeti/Analysis/Matrix/SingularValues/Decomposition.lean`,
+`TauCeti/Analysis/Matrix/Eigenvalues/Gram.lean` and `TauCeti/Analysis/Matrix/SingularValues.lean`
+(Tau Ceti `main` commit `38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99`): The definitions are
+`Matrix.rectDiagonal`, `Matrix.rectDiagonal_apply`, `Matrix.singularValueDiagonal` and
+`Matrix.singularValueDiagonal_def`; the diagonal's singular values, existence and uniqueness are
+`Matrix.singularValues_rectDiagonal`,
 `Matrix.exists_unitary_conjTranspose_mul_eq_singularValueDiagonal` and
-`Matrix.singularValues_eq_of_conjTranspose_mul_eq_rectDiagonal`. In
-`TauCeti/Analysis/Matrix/Eigenvalues/Gram.lean`: `Matrix.sq_singularValues_eq_eigenvalues₀`. In
-`TauCeti/Analysis/Matrix/SingularValues.lean`: `Matrix.rank_eq_card_support_singularValues`,
-`Matrix.frobenius_norm_sq_eq_sum_sq_singularValues` and
-`Matrix.IsHermitian.singularValues_eq_abs_eigenvalues₀`.
+`Matrix.singularValues_eq_of_conjTranspose_mul_eq_rectDiagonal`; Gram eigenvalues are
+`Matrix.sq_singularValues_eq_eigenvalues₀`; rank, Frobenius norm and the Hermitian case are
+`Matrix.rank_eq_card_support_singularValues`, `Matrix.frobenius_norm_sq_eq_sum_sq_singularValues`
+and `Matrix.IsHermitian.singularValues_eq_abs_eigenvalues₀`. Beyond the smaller dimension, the
+singular values vanish by `Matrix.singularValues_toEuclideanLin_eq_zero_of_rank_le`.
 
 *Needs:* Mathlib `LinearMap.singularValues`, `Matrix.IsHermitian.eigenvalues₀`, the Frobenius
 norm; Tau Ceti's factorization of linear maps through their singular values, orbit

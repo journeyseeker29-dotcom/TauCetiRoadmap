@@ -497,10 +497,17 @@ Sources: [SS, Thm. V.1.3, p. 222; Cor. V.1.4, p. 223]; [H96, (15.1), p. 310; (15
   endomorphism of a finite-dimensional space is bijective exactly when 0 is not in its
   spectrum.
 
-*In Tau Ceti:* all of this section, in `TauCeti/LinearAlgebra/Matrix/SylvesterMap/Basic.lean`: the
-map `Matrix.sylvesterMap` with `Matrix.sylvesterMap_apply`, over any commutative ring; its spectrum
-`Matrix.spectrum_sylvesterMap` and unique solvability `Matrix.bijective_sylvesterMap_iff`, over any
-algebraically closed field.
+*In Tau Ceti:* the statements of this section except the triangularization route, the three checks,
+and the Kronecker form for rectangular matrices, in
+`TauCeti/LinearAlgebra/Matrix/SylvesterMap/Basic.lean`,
+`TauCeti/LinearAlgebra/Matrix/SylvesterMap/Solution.lean` and
+`TauCeti/Analysis/Matrix/SylvesterMap.lean` (Tau Ceti `main` commit
+`38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99`): The map is `Matrix.sylvesterMap`, with
+`Matrix.sylvesterMap_def` and `Matrix.sylvesterMap_apply` over any commutative ring; its relation to
+continuous operators is `Matrix.toContinuousLinearMap_toLpLin_sylvesterMap`; its spectrum and unique
+solvability over an algebraically closed field are `Matrix.spectrum_sylvesterMap` and
+`Matrix.bijective_sylvesterMap_iff`. For square matrices the Kronecker form is
+`Matrix.sylvesterOpMatrix_def` and `Matrix.sylvesterOpMatrix_mulVec`.
 
 *Needs:* 1.1 (triangularization through the Jordan form); Mathlib `mulLeftLinearMap`,
 `mulRightLinearMap`, `Matrix.kroneckerMap`, `spectrum`; Tau Ceti `ContinuousLinearMap.sylvester`

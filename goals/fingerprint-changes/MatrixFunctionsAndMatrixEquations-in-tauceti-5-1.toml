@@ -1,0 +1,7 @@
+[[section]]
+key = "MatrixFunctionsAndMatrixEquations.5.1"
+from_fp = "06deb3c33df5"
+to_fp = "385f0333f624"
+fp_rule = 1
+kind = "editorial"
+note = "Name the declarations on Tau Ceti main (38ecd6e1) that prove the indicated parts of 5.1, and state what is not covered. The mathematical statements are unchanged."

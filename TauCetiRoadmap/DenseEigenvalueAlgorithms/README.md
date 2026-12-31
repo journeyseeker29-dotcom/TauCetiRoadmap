@@ -295,7 +295,9 @@ classification, rank through `toEuclideanLin` and Frobenius seminorm (see
   leaves singular values `1.618…, 0.618…` (`√((3 ± √5)/2)`), and deleting column `1` leaves
   `1, 1`; both satisfy `σᵢ₊₁(A) ≤ σᵢ(Â) ≤ σᵢ(A)` with `σ₂(A) = 0`.
 
-*In Tau Ceti:* both headlines, in `TauCeti/Analysis/Matrix/SingularValues/Interlacing.lean`:
+*In Tau Ceti:* the statements of this section except the two numerical checks and the
+Cauchy-interlacing proof route, in `TauCeti/Analysis/Matrix/SingularValues/Interlacing.lean` (Tau
+Ceti `main` commit `38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99`): Column and row interlacing are
 `Matrix.singularValues_submatrix_interlace` and `Matrix.singularValues_submatrix_rows_interlace`,
 for an embedding of the retained indices; one deletion is the case of cardinality difference `1`.
 
